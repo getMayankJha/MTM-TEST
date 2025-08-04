@@ -1,0 +1,983 @@
+[
+  {
+    "productLaunchType": "Product Launch China Normal Cosmetics",
+    "complexity": "1T/2T",
+    "campaignType": "Standard",
+    "posm": "Yes:DMI Produced",
+    "milestones": [
+      {
+        "category": "COLLECTOR / PRODUCT",
+        "milestone": "GO BRIEF MAGELLAN",
+        "mad": "M-15"
+      },
+      {
+        "category": "COLLECTOR / PRODUCT",
+        "milestone": "GO PROJECT MAGELLAN",
+        "mad": "M-14"
+      },
+      {
+        "category": "COLLECTOR / PRODUCT",
+        "milestone": "OK PACK",
+        "mad": "M-14"
+      },
+      {
+        "category": "COLLECTOR / PRODUCT",
+        "milestone": "OK FORMULA",
+        "mad": "M-13"
+      },
+      {
+        "category": "COLLECTOR / PRODUCT",
+        "milestone": "GO LAUNCH MAGELLAN",
+        "mad": "M-12.5"
+      },
+      {
+        "category": "COLLECTOR / PRODUCT",
+        "milestone": "MARKETING BOOK",
+        "mad": "M-11.5"
+      },
+      {
+        "category": "COLLECTOR / PRODUCT",
+        "milestone": "DEFINITIVE ARTWORKS",
+        "mad": "M-7"
+      },
+      {
+        "category": "COLLECTOR / PRODUCT",
+        "milestone": "SAMPLES FOR TESTING CHINA",
+        "mad": "M-5"
+      },
+      {
+        "category": "COLLECTOR / PRODUCT",
+        "milestone": "GO OFF/CLAIMS",
+        "mad": "M-7"
+      },
+      {
+        "category": "COLLECTOR / PRODUCT",
+        "milestone": "MAD FSC CHINA",
+        "mad": "M-2"
+      },
+      {
+        "category": "CAMPAIGN",
+        "milestone": "STRATEGY & COMMUNICATION BRIEF",
+        "mad": "M-12"
+      },
+      {
+        "category": "CAMPAIGN",
+        "milestone": "ACTIVATION STRATEGY ALIGNMENT",
+        "mad": "M-11"
+      },
+      {
+        "category": "CAMPAIGN",
+        "milestone": "GO 360 KICK OFF",
+        "mad": "M-9"
+      },
+      {
+        "category": "CAMPAIGN",
+        "milestone": "PRE-SHOOTS CONSULTATION",
+        "mad": "M-9"
+      },
+      {
+        "category": "CAMPAIGN",
+        "milestone": "HERO SHOOT",
+        "mad": "M-7"
+      },
+      {
+        "category": "CAMPAIGN",
+        "milestone": "BRIEF POSM RETAIL DEV",
+        "mad": "M-8",
+        "complexity": "COMPLEXITY 3"
+      },
+      {
+        "category": "CAMPAIGN",
+        "milestone": "BRIEF POSM RETAIL DEV",
+        "mad": "M-6",
+        "complexity": "COMPLEXITY 1&2"
+      },
+      {
+        "category": "CAMPAIGN",
+        "milestone": "WIP POSM SHARING",
+        "mad": "M-6"
+      },
+      {
+        "category": "CAMPAIGN",
+        "milestone": "POSM ORDER BOOK",
+        "mad": "M-5.5",
+        "complexity": "COMPLEXITY 3"
+      },
+      {
+        "category": "CAMPAIGN",
+        "milestone": "POSM ORDER BOOK",
+        "mad": "M-4.5",
+        "complexity": "COMPLEXITY 1&2"
+      },
+      {
+        "category": "CAMPAIGN",
+        "milestone": "GO 360 STRATEGIC NOTE",
+        "mad": "M-5"
+      },
+      {
+        "category": "CAMPAIGN",
+        "milestone": "PDP SHOOT",
+        "mad": "M-5"
+      },
+      {
+        "category": "CAMPAIGN",
+        "milestone": "GO KEY VISUALS",
+        "mad": "M-4"
+      },
+      {
+        "category": "CAMPAIGN",
+        "milestone": "ERETAIL COMPONENTS",
+        "mad": "M-3"
+      },
+      {
+        "category": "CAMPAIGN",
+        "milestone": "DMI ASSETS FINAL LIST",
+        "mad": "M-2"
+      },
+      {
+        "category": "CAMPAIGN",
+        "milestone": "CAMPAIGN BOOKS",
+        "mad": "M-2"
+      },
+      {
+        "category": "CAMPAIGN",
+        "milestone": "GO E-RETAIL PDP ASSETS",
+        "mad": "M-2"
+      },
+      {
+        "category": "CAMPAIGN",
+        "milestone": "GO PRIORITY PAID MEDIA ASSETS",
+        "mad": "M-1"
+      },
+      {
+        "category": "CAMPAIGN",
+        "milestone": "OTHER ASSETS",
+        "mad": "MAD"
+      },
+      {
+        "category": "CAMPAIGN",
+        "milestone": "MAD FACTORY/POSM",
+        "mad": "MAD"
+      },
+      {
+        "category": "CAMPAIGN",
+        "milestone": "OCD",
+        "mad": "M+4"
+      },
+      {
+        "category": "CAMPAIGN",
+        "milestone": "ASSETS PERFORMANCE REVIEW",
+        "mad": "M+7"
+      }
+    ]
+  },
+
+  {
+  "productLaunchType": "Product Launch China Normal Cosmetics",
+  "complexity": "1T/2T",
+  "campaignType": "Standard",
+  "posm": "Yes:Locally Produced",
+  "milestones": [
+    { "category": "COLLECTOR / PRODUCT", "milestone": "GO BRIEF MAGELLAN", "mad": "M-15" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "GO PROJECT MAGELLAN", "mad": "M-14" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "OK PACK", "mad": "M-14" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "OK FORMULA", "mad": "M-13" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "GO LAUNCH MAGELLAN", "mad": "M-12.5" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "MARKETING BOOK", "mad": "M-11.5" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "DEFINITIVE ARTWORKS", "mad": "M-7" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "SAMPLES FOR TESTING CHINA", "mad": "M-5" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "GO OFF/CLAIMS", "mad": "M-7" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "MAD FSC CHINA", "mad": "M-2" },
+    { "category": "CAMPAIGN", "milestone": "STRATEGY & COMMUNICATION BRIEF", "mad": "M-12" },
+    { "category": "CAMPAIGN", "milestone": "ACTIVATION STRATEGY ALIGNMENT", "mad": "M-11" },
+    { "category": "CAMPAIGN", "milestone": "GO 360 KICK OFF", "mad": "M-9" },
+    { "category": "CAMPAIGN", "milestone": "PRE-SHOOTS CONSULTATION", "mad": "M-8" },
+    { "category": "CAMPAIGN", "milestone": "HERO SHOOT", "mad": "M-6" },
+    { "category": "CAMPAIGN", "milestone": "WIP POSM SHARING", "mad": "M-6" },
+    { "category": "CAMPAIGN", "milestone": "POSM ORDER BOOK", "mad": "M-3.5", "complexity": "COMPLEXITY 1&2" },
+    { "category": "CAMPAIGN", "milestone": "GO 360 STRATEGIC NOTE", "mad": "M-5" },
+    { "category": "CAMPAIGN", "milestone": "PDP SHOOT", "mad": "M-5" },
+    { "category": "CAMPAIGN", "milestone": "GO KEY VISUALS", "mad": "M-3" },
+    { "category": "CAMPAIGN", "milestone": "ERETAIL COMPONENTS", "mad": "M-3" },
+    { "category": "CAMPAIGN", "milestone": "DMI ASSETS FINAL LIST", "mad": "M-2" },
+    { "category": "CAMPAIGN", "milestone": "CAMPAIGN BOOKS", "mad": "M-2" },
+    { "category": "CAMPAIGN", "milestone": "GO E-RETAIL PDP ASSETS", "mad": "M-2" },
+    { "category": "CAMPAIGN", "milestone": "GO PRIORITY PAID MEDIA ASSETS", "mad": "M-1" },
+    { "category": "CAMPAIGN", "milestone": "OTHER ASSETS", "mad": "MAD" },
+    { "category": "CAMPAIGN", "milestone": "MAD FACTORY/POSM", "mad": "MAD" },
+    { "category": "CAMPAIGN", "milestone": "OCD", "mad": "M+4" },
+    { "category": "CAMPAIGN", "milestone": "ASSETS PERFORMANCE REVIEW", "mad": "M+7" }
+  ]
+},
+{
+  "productLaunchType": "Product Launch China Normal Cosmetics",
+  "complexity": "1T/2T",
+  "campaignType": "Standard",
+  "posm": "No",
+  "milestones": [
+    { "category": "COLLECTOR / PRODUCT", "milestone": "GO BRIEF MAGELLAN", "mad": "M-15" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "GO PROJECT MAGELLAN", "mad": "M-14" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "OK PACK", "mad": "M-14" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "OK FORMULA", "mad": "M-13" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "GO LAUNCH MAGELLAN", "mad": "M-12.5" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "MARKETING BOOK", "mad": "M-11.5" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "DEFINITIVE ARTWORKS", "mad": "M-7" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "SAMPLES FOR TESTING CHINA", "mad": "M-5" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "GO OFF/CLAIMS", "mad": "M-7" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "MAD FSC CHINA", "mad": "M-2" },
+    { "category": "CAMPAIGN", "milestone": "STRATEGY & COMMUNICATION BRIEF", "mad": "M-9" },
+    { "category": "CAMPAIGN", "milestone": "ACTIVATION STRATEGY ALIGNMENT", "mad": "M-11" },
+    { "category": "CAMPAIGN", "milestone": "GO 360 KICK OFF", "mad": "M-6" },
+    { "category": "CAMPAIGN", "milestone": "PRE-SHOOTS CONSULTATION", "mad": "M-6" },
+    { "category": "CAMPAIGN", "milestone": "HERO SHOOT", "mad": "M-4" },
+    { "category": "CAMPAIGN", "milestone": "GO 360 STRATEGIC NOTE", "mad": "M-5" },
+    { "category": "CAMPAIGN", "milestone": "PDP SHOOT", "mad": "M-5" },
+    { "category": "CAMPAIGN", "milestone": "GO KEY VISUALS", "mad": "M-1" },
+    { "category": "CAMPAIGN", "milestone": "ERETAIL COMPONENTS", "mad": "M-3" },
+    { "category": "CAMPAIGN", "milestone": "DMI ASSETS FINAL LIST", "mad": "M-2" },
+    { "category": "CAMPAIGN", "milestone": "CAMPAIGN BOOKS", "mad": "M-2" },
+    { "category": "CAMPAIGN", "milestone": "GO E-RETAIL PDP ASSETS", "mad": "M-2" },
+    { "category": "CAMPAIGN", "milestone": "GO PRIORITY PAID MEDIA ASSETS", "mad": "M-1" },
+    { "category": "CAMPAIGN", "milestone": "OTHER ASSETS", "mad": "MAD" },
+    { "category": "CAMPAIGN", "milestone": "MAD FACTORY/POSM", "mad": "MAD" },
+    { "category": "CAMPAIGN", "milestone": "OCD", "mad": "M+4" },
+    { "category": "CAMPAIGN", "milestone": "ASSETS PERFORMANCE REVIEW", "mad": "M+7" }
+  ]
+},
+{
+  "productLaunchType": "Product Launch China Normal Cosmetics",
+  "complexity": "1T/2T",
+  "campaignType": "New Territory",
+  "posm": "Yes:DMI Produced",
+  "milestones": [
+    { "category": "COLLECTOR / PRODUCT", "milestone": "GO BRIEF MAGELLAN", "mad": "M-15" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "GO PROJECT MAGELLAN", "mad": "M-14" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "OK PACK", "mad": "M-14" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "OK FORMULA", "mad": "M-13" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "GO LAUNCH MAGELLAN", "mad": "M-12.5" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "MARKETING BOOK", "mad": "M-11.5" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "DEFINITIVE ARTWORKS", "mad": "M-7" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "SAMPLES FOR TESTING CHINA", "mad": "M-5" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "GO OFF/CLAIMS", "mad": "M-7" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "MAD FSC CHINA", "mad": "M-2" },
+    { "category": "CAMPAIGN", "milestone": "STRATEGY & COMMUNICATION BRIEF", "mad": "M-16" },
+    { "category": "CAMPAIGN", "milestone": "ACTIVATION STRATEGY ALIGNMENT", "mad": "M-11" },
+    { "category": "CAMPAIGN", "milestone": "GO 360 KICK OFF", "mad": "M-12" },
+    { "category": "CAMPAIGN", "milestone": "PRE-SHOOTS CONSULTATION", "mad": "M-9" },
+    { "category": "CAMPAIGN", "milestone": "HERO SHOOT", "mad": "M-7" },
+    { "category": "CAMPAIGN", "milestone": "BRIEF POSM RETAIL DEV", "mad": "M-8", "complexity": "COMPLEXITY 3" },
+    { "category": "CAMPAIGN", "milestone": "BRIEF POSM RETAIL DEV", "mad": "M-6", "complexity": "COMPLEXITY 1&2" },
+    { "category": "CAMPAIGN", "milestone": "WIP POSM SHARING", "mad": "M-6" },
+    { "category": "CAMPAIGN", "milestone": "POSM ORDER BOOK", "mad": "M-5.5", "complexity": "COMPLEXITY 3" },
+    { "category": "CAMPAIGN", "milestone": "POSM ORDER BOOK", "mad": "M-4.5", "complexity": "COMPLEXITY 1&2" },
+    { "category": "CAMPAIGN", "milestone": "GO 360 STRATEGIC NOTE", "mad": "M-5" },
+    { "category": "CAMPAIGN", "milestone": "PDP SHOOT", "mad": "M-5" },
+    { "category": "CAMPAIGN", "milestone": "GO KEY VISUALS", "mad": "M-4" },
+    { "category": "CAMPAIGN", "milestone": "ERETAIL COMPONENTS", "mad": "M-3" },
+    { "category": "CAMPAIGN", "milestone": "DMI ASSETS FINAL LIST", "mad": "M-2" },
+    { "category": "CAMPAIGN", "milestone": "CAMPAIGN BOOKS", "mad": "M-2" },
+    { "category": "CAMPAIGN", "milestone": "GO E-RETAIL PDP ASSETS", "mad": "M-2" },
+    { "category": "CAMPAIGN", "milestone": "GO PRIORITY PAID MEDIA ASSETS", "mad": "M-1" },
+    { "category": "CAMPAIGN", "milestone": "MAD FACTORY/POSM", "mad": "MAD" },
+    { "category": "CAMPAIGN", "milestone": "OCD", "mad": "M+4" },
+    { "category": "CAMPAIGN", "milestone": "ASSETS PERFORMANCE REVIEW", "mad": "M+7" }
+  ]
+},
+{
+  "productLaunchType": "Product Launch China Normal Cosmetics",
+  "complexity": "1T/2T",
+  "campaignType": "New Territory",
+  "posm": "Yes:Locally Produced",
+  "milestones": [
+    {
+      "category": "COLLECTOR / PRODUCT",
+      "milestone": "GO BRIEF MAGELLAN",
+      "mad": "M-15"
+    },
+    {
+      "category": "COLLECTOR / PRODUCT",
+      "milestone": "GO PROJECT MAGELLAN",
+      "mad": "M-14"
+    },
+    {
+      "category": "COLLECTOR / PRODUCT",
+      "milestone": "OK PACK",
+      "mad": "M-14"
+    },
+    {
+      "category": "COLLECTOR / PRODUCT",
+      "milestone": "OK FORMULA",
+      "mad": "M-13"
+    },
+    {
+      "category": "COLLECTOR / PRODUCT",
+      "milestone": "GO LAUNCH MAGELLAN",
+      "mad": "M-12.5"
+    },
+    {
+      "category": "COLLECTOR / PRODUCT",
+      "milestone": "MARKETING BOOK",
+      "mad": "M-11.5"
+    },
+    {
+      "category": "COLLECTOR / PRODUCT",
+      "milestone": "DEFINITIVE ARTWORKS",
+      "mad": "M-7"
+    },
+    {
+      "category": "COLLECTOR / PRODUCT",
+      "milestone": "SAMPLES FOR TESTING CHINA",
+      "mad": "M-5"
+    },
+    {
+      "category": "COLLECTOR / PRODUCT",
+      "milestone": "GO OFF/CLAIMS",
+      "mad": "M-7"
+    },
+    {
+      "category": "COLLECTOR / PRODUCT",
+      "milestone": "MAD FSC CHINA",
+      "mad": "M-2"
+    },
+    {
+      "category": "CAMPAIGN",
+      "milestone": "STRATEGY & COMMUNICATION BRIEF",
+      "mad": "M-16"
+    },
+    {
+      "category": "CAMPAIGN",
+      "milestone": "ACTIVATION STRATEGY ALIGNMENT",
+      "mad": "M-11"
+    },
+    {
+      "category": "CAMPAIGN",
+      "milestone": "GO 360 KICK OFF",
+      "mad": "M-12"
+    },
+    {
+      "category": "CAMPAIGN",
+      "milestone": "PRE-SHOOTS CONSULTATION",
+      "mad": "M-8"
+    },
+    {
+      "category": "CAMPAIGN",
+      "milestone": "HERO SHOOT",
+      "mad": "M-6"
+    },
+    {
+      "category": "CAMPAIGN",
+      "milestone": "WIP POSM SHARING",
+      "mad": "M-6"
+    },
+    {
+      "category": "CAMPAIGN",
+      "milestone": "POSM ORDER BOOK",
+      "mad": "M-3.5",
+      "complexity": "COMPLEXITY 1&2"
+    },
+    {
+      "category": "CAMPAIGN",
+      "milestone": "GO 360 STRATEGIC NOTE",
+      "mad": "M-5"
+    },
+    {
+      "category": "CAMPAIGN",
+      "milestone": "PDP SHOOT",
+      "mad": "M-5"
+    },
+    {
+      "category": "CAMPAIGN",
+      "milestone": "GO KEY VISUALS",
+      "mad": "M-3"
+    },
+    {
+      "category": "CAMPAIGN",
+      "milestone": "ERETAIL COMPONENTS",
+      "mad": "M-3"
+    },
+    {
+      "category": "CAMPAIGN",
+      "milestone": "DMI ASSETS FINAL LIST",
+      "mad": "M-2"
+    },
+    {
+      "category": "CAMPAIGN",
+      "milestone": "CAMPAIGN BOOKS",
+      "mad": "M-2"
+    },
+    {
+      "category": "CAMPAIGN",
+      "milestone": "GO E-RETAIL PDP ASSETS",
+      "mad": "M-2"
+    },
+    {
+      "category": "CAMPAIGN",
+      "milestone": "GO PRIORITY PAID MEDIA ASSETS",
+      "mad": "M-1"
+    },
+    {
+      "category": "CAMPAIGN",
+      "milestone": "MAD FACTORY/POSM",
+      "mad": "MAD"
+    },
+    {
+      "category": "CAMPAIGN",
+      "milestone": "OCD",
+      "mad": "M+4"
+    },
+    {
+      "category": "CAMPAIGN",
+      "milestone": "ASSETS PERFORMANCE REVIEW",
+      "mad": "M+7"
+    }
+  ]
+},
+{
+  "productLaunchType": "Product Launch China Normal Cosmetics",
+  "complexity": "1T/2T",
+  "campaignType": "New Territory",
+  "posm": "No",
+  "milestones": [
+    { "category": "COLLECTOR / PRODUCT", "milestone": "GO BRIEF MAGELLAN", "mad": "M-15" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "GO PROJECT MAGELLAN", "mad": "M-14" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "OK PACK", "mad": "M-14" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "OK FORMULA", "mad": "M-13" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "GO LAUNCH MAGELLAN", "mad": "M-12.5" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "MARKETING BOOK", "mad": "M-11.5" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "DEFINITIVE ARTWORKS", "mad": "M-7" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "SAMPLES FOR TESTING CHINA", "mad": "M-5" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "GO OFF/CLAIMS", "mad": "M-7" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "MAD FSC CHINA", "mad": "M-2" },
+    
+    { "category": "CAMPAIGN", "milestone": "STRATEGY & COMMUNICATION BRIEF", "mad": "M-13" },
+    { "category": "CAMPAIGN", "milestone": "ACTIVATION STRATEGY ALIGNMENT", "mad": "M-11" },
+    { "category": "CAMPAIGN", "milestone": "GO 360 KICK OFF", "mad": "M-6" },
+    { "category": "CAMPAIGN", "milestone": "PRE-SHOOTS CONSULTATION", "mad": "M-6" },
+    { "category": "CAMPAIGN", "milestone": "HERO SHOOT", "mad": "M-4" },
+    { "category": "CAMPAIGN", "milestone": "GO 360 STRATEGIC NOTE", "mad": "M-5" },
+    { "category": "CAMPAIGN", "milestone": "PDP SHOOT", "mad": "M-5" },
+    { "category": "CAMPAIGN", "milestone": "GO KEY VISUALS", "mad": "M-1" },
+    { "category": "CAMPAIGN", "milestone": "ERETAIL COMPONENTS", "mad": "M-3" },
+    { "category": "CAMPAIGN", "milestone": "DMI ASSETS FINAL LIST", "mad": "M-2" },
+    { "category": "CAMPAIGN", "milestone": "CAMPAIGN BOOKS", "mad": "M-2" },
+    { "category": "CAMPAIGN", "milestone": "GO E-RETAIL PDP ASSETS", "mad": "M-2" },
+    { "category": "CAMPAIGN", "milestone": "GO PRIORITY PAID MEDIA ASSETS", "mad": "M-1" },
+    { "category": "CAMPAIGN", "milestone": "MAD FACTORY/POSM", "mad": "MAD" },
+    { "category": "CAMPAIGN", "milestone": "OCD", "mad": "M+4" },
+    { "category": "CAMPAIGN", "milestone": "ASSETS PERFORMANCE REVIEW", "mad": "M+7" }
+  ]
+},
+{
+  "productLaunchType": "Product Launch China Normal Cosmetics",
+  "complexity": "1T/2T",
+  "campaignType": "No Dedicated Campaign",
+  "posm": "None",
+  "milestones": [
+    { "category": "COLLECTOR / PRODUCT", "milestone": "GO BRIEF MAGELLAN", "mad": "M-15" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "GO PROJECT MAGELLAN", "mad": "M-14" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "OK PACK", "mad": "M-14" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "OK FORMULA", "mad": "M-13" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "GO LAUNCH MAGELLAN", "mad": "M-12.5" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "MARKETING BOOK", "mad": "M-11.5" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "DEFINITIVE ARTWORKS", "mad": "M-7" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "SAMPLES FOR TESTING CHINA", "mad": "M-5" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "GO OFF/CLAIMS", "mad": "M-7" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "MAD FSC CHINA", "mad": "M-2" },
+    
+    { "category": "CAMPAIGN", "milestone": "PDP SHOOT", "mad": "M-5" },
+    { "category": "CAMPAIGN", "milestone": "ERETAIL COMPONENTS", "mad": "M-3" },
+    { "category": "CAMPAIGN", "milestone": "GO E-RETAIL PDP ASSETS", "mad": "M-2" },
+    { "category": "CAMPAIGN", "milestone": "MAD FACTORY/POSM", "mad": "MAD" },
+    { "category": "CAMPAIGN", "milestone": "OCD", "mad": "M+4" },
+    { "category": "CAMPAIGN", "milestone": "ASSETS PERFORMANCE REVIEW", "mad": "M+7" }
+  ]
+},
+{
+  "productLaunchType": "Product Launch China Normal Cosmetics",
+  "complexity": "3T/4T",
+  "campaignType": "Standard",
+  "posm": "Yes:DMI Produced",
+  "milestones": [
+    { "category": "COLLECTOR / PRODUCT", "milestone": "GO BRIEF MAGELLAN", "mad": "M-22" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "GO PROJECT MAGELLAN", "mad": "M-20" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "OK PACK", "mad": "M-20" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "OK FORMULA", "mad": "M-17" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "GO LAUNCH MAGELLAN", "mad": "M-17" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "MARKETING BOOK", "mad": "M-14.5" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "DEFINITIVE ARTWORKS", "mad": "M-8" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "SAMPLES FOR TESTING CHINA", "mad": "M-5" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "GO OFF/CLAIMS", "mad": "M-6" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "MAD FSC CHINA", "mad": "M-2" },
+    { "category": "CAMPAIGN", "milestone": "STRATEGY & COMMUNICATION BRIEF", "mad": "M-12" },
+    { "category": "CAMPAIGN", "milestone": "ACTIVATION STRATEGY ALIGNMENT", "mad": "M-11" },
+    { "category": "CAMPAIGN", "milestone": "GO 360 KICK OFF", "mad": "M-9" },
+    { "category": "CAMPAIGN", "milestone": "PRE-SHOOTS CONSULTATION", "mad": "M-9" },
+    { "category": "CAMPAIGN", "milestone": "HERO SHOOT", "mad": "M-7" },
+    { "category": "CAMPAIGN", "milestone": "BRIEF POSM RETAIL DEV", "mad": "M-8", "complexity": "COMPLEXITY 3" },
+    { "category": "CAMPAIGN", "milestone": "BRIEF POSM RETAIL DEV", "mad": "M-6", "complexity": "COMPLEXITY 1&2" },
+    { "category": "CAMPAIGN", "milestone": "WIP POSM SHARING", "mad": "M-6" },
+    { "category": "CAMPAIGN", "milestone": "POSM ORDER BOOK", "mad": "M-5.5", "complexity": "COMPLEXITY 3" },
+    { "category": "CAMPAIGN", "milestone": "POSM ORDER BOOK", "mad": "M-4.5", "complexity": "COMPLEXITY 1&2" },
+    { "category": "CAMPAIGN", "milestone": "GO 360 STRATEGIC NOTE", "mad": "M-5" },
+    { "category": "CAMPAIGN", "milestone": "PDP SHOOT", "mad": "M-5" },
+    { "category": "CAMPAIGN", "milestone": "GO KEY VISUALS", "mad": "M-4" },
+    { "category": "CAMPAIGN", "milestone": "ERETAIL COMPONENTS", "mad": "M-3" },
+    { "category": "CAMPAIGN", "milestone": "DMI ASSETS FINAL LIST", "mad": "M-2" },
+    { "category": "CAMPAIGN", "milestone": "CAMPAIGN BOOKS", "mad": "M-2" },
+    { "category": "CAMPAIGN", "milestone": "GO E-RETAIL PDP ASSETS", "mad": "M-2" },
+    { "category": "CAMPAIGN", "milestone": "GO PRIORITY PAID MEDIA ASSETS", "mad": "M-1" },
+    { "category": "CAMPAIGN", "milestone": "OTHER ASSETS", "mad": "MAD" },
+    { "category": "CAMPAIGN", "milestone": "MAD FACTORY/POSM", "mad": "MAD" },
+    { "category": "CAMPAIGN", "milestone": "OCD", "mad": "M+4" },
+    { "category": "CAMPAIGN", "milestone": "ASSETS PERFORMANCE REVIEW", "mad": "M+7" }
+  ]
+},
+{
+  "productLaunchType": "Product Launch China Normal Cosmetics",
+  "complexity": "3T/4T",
+  "campaignType": "Standard",
+  "posm": "Yes:Locally Produced",
+  "milestones": [
+    { "category": "COLLECTOR / PRODUCT", "milestone": "GO BRIEF MAGELLAN", "mad": "M-22" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "GO PROJECT MAGELLAN", "mad": "M-20" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "OK PACK", "mad": "M-20" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "OK FORMULA", "mad": "M-17" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "GO LAUNCH MAGELLAN", "mad": "M-17" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "MARKETING BOOK", "mad": "M-14.5" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "DEFINITIVE ARTWORKS", "mad": "M-8" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "SAMPLES FOR TESTING CHINA", "mad": "M-5" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "GO OFF/CLAIMS", "mad": "M-6" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "MAD FSC CHINA", "mad": "M-2" },
+    { "category": "CAMPAIGN", "milestone": "STRATEGY & COMMUNICATION BRIEF", "mad": "M-12" },
+    { "category": "CAMPAIGN", "milestone": "ACTIVATION STRATEGY ALIGNMENT", "mad": "M-11" },
+    { "category": "CAMPAIGN", "milestone": "GO 360 KICK OFF", "mad": "M-9" },
+    { "category": "CAMPAIGN", "milestone": "PRE-SHOOTS CONSULTATION", "mad": "M-8" },
+    { "category": "CAMPAIGN", "milestone": "HERO SHOOT", "mad": "M-6" },
+    { "category": "CAMPAIGN", "milestone": "WIP POSM SHARING", "mad": "M-6" },
+    { "category": "CAMPAIGN", "milestone": "POSM ORDER BOOK", "mad": "M-3.5", "complexity": "COMPLEXITY 1&2" },
+    { "category": "CAMPAIGN", "milestone": "GO 360 STRATEGIC NOTE", "mad": "M-5" },
+    { "category": "CAMPAIGN", "milestone": "PDP SHOOT", "mad": "M-5" },
+    { "category": "CAMPAIGN", "milestone": "GO KEY VISUALS", "mad": "M-3" },
+    { "category": "CAMPAIGN", "milestone": "ERETAIL COMPONENTS", "mad": "M-3" },
+    { "category": "CAMPAIGN", "milestone": "DMI ASSETS FINAL LIST", "mad": "M-2" },
+    { "category": "CAMPAIGN", "milestone": "CAMPAIGN BOOKS", "mad": "M-2" },
+    { "category": "CAMPAIGN", "milestone": "GO E-RETAIL PDP ASSETS", "mad": "M-2" },
+    { "category": "CAMPAIGN", "milestone": "GO PRIORITY PAID MEDIA ASSETS", "mad": "M-1" },
+    { "category": "CAMPAIGN", "milestone": "OTHER ASSETS", "mad": "MAD" },
+    { "category": "CAMPAIGN", "milestone": "MAD FACTORY/POSM", "mad": "MAD" },
+    { "category": "CAMPAIGN", "milestone": "OCD", "mad": "M+4" },
+    { "category": "CAMPAIGN", "milestone": "ASSETS PERFORMANCE REVIEW", "mad": "M+7" }
+  ]
+},
+{
+  "productLaunchType": "Product Launch China Normal Cosmetics",
+  "complexity": "3T/4T",
+  "campaignType": "Standard",
+  "posm": "No",
+  "milestones": [
+    { "category": "COLLECTOR / PRODUCT", "milestone": "GO BRIEF MAGELLAN", "mad": "M-22" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "GO PROJECT MAGELLAN", "mad": "M-20" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "OK PACK", "mad": "M-20" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "OK FORMULA", "mad": "M-17" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "GO LAUNCH MAGELLAN", "mad": "M-17" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "MARKETING BOOK", "mad": "M-14.5" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "DEFINITIVE ARTWORKS", "mad": "M-8" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "SAMPLES FOR TESTING CHINA", "mad": "M-5" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "GO OFF/CLAIMS", "mad": "M-6" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "MAD FSC CHINA", "mad": "M-2" },
+
+    { "category": "CAMPAIGN", "milestone": "STRATEGY & COMMUNICATION BRIEF", "mad": "M-9" },
+    { "category": "CAMPAIGN", "milestone": "ACTIVATION STRATEGY ALIGNMENT", "mad": "M-11" },
+    { "category": "CAMPAIGN", "milestone": "GO 360 KICK OFF", "mad": "M-6" },
+    { "category": "CAMPAIGN", "milestone": "PRE-SHOOTS CONSULTATION", "mad": "M-6" },
+    { "category": "CAMPAIGN", "milestone": "HERO SHOOT", "mad": "M-4" },
+    { "category": "CAMPAIGN", "milestone": "GO 360 STRATEGIC NOTE", "mad": "M-5" },
+    { "category": "CAMPAIGN", "milestone": "PDP SHOOT", "mad": "M-5" },
+    { "category": "CAMPAIGN", "milestone": "GO KEY VISUALS", "mad": "M-1" },
+    { "category": "CAMPAIGN", "milestone": "ERETAIL COMPONENTS", "mad": "M-3" },
+    { "category": "CAMPAIGN", "milestone": "DMI ASSETS FINAL LIST", "mad": "M-2" },
+    { "category": "CAMPAIGN", "milestone": "CAMPAIGN BOOKS", "mad": "M-2" },
+    { "category": "CAMPAIGN", "milestone": "GO E-RETAIL PDP ASSETS", "mad": "M-2" },
+    { "category": "CAMPAIGN", "milestone": "GO PRIORITY PAID MEDIA ASSETS", "mad": "M-1" },
+    { "category": "CAMPAIGN", "milestone": "MAD FACTORY/POSM", "mad": "MAD" },
+    { "category": "CAMPAIGN", "milestone": "OCD", "mad": "M+4" },
+    { "category": "CAMPAIGN", "milestone": "ASSETS PERFORMANCE REVIEW", "mad": "M+7" }
+  ]
+},
+{
+  "productLaunchType": "Product Launch China Normal Cosmetics",
+  "complexity": "3T/4T",
+  "campaignType": "New Territory",
+  "posm": "Yes:DMI Produced",
+  "milestones": [
+    { "category": "COLLECTOR / PRODUCT", "milestone": "GO BRIEF MAGELLAN", "mad": "M-22" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "GO PROJECT MAGELLAN", "mad": "M-20" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "OK PACK", "mad": "M-20" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "OK FORMULA", "mad": "M-17" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "GO LAUNCH MAGELLAN", "mad": "M-17" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "MARKETING BOOK", "mad": "M-14.5" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "DEFINITIVE ARTWORKS", "mad": "M-8" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "SAMPLES FOR TESTING CHINA", "mad": "M-5" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "GO OFF/CLAIMS", "mad": "M-6" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "MAD FSC CHINA", "mad": "M-2" },
+
+    { "category": "CAMPAIGN", "milestone": "STRATEGY & COMMUNICATION BRIEF", "mad": "M-16" },
+    { "category": "CAMPAIGN", "milestone": "ACTIVATION STRATEGY ALIGNMENT", "mad": "M-11" },
+    { "category": "CAMPAIGN", "milestone": "GO 360 KICK OFF", "mad": "M-12" },
+    { "category": "CAMPAIGN", "milestone": "PRE-SHOOTS CONSULTATION", "mad": "M-9" },
+    { "category": "CAMPAIGN", "milestone": "HERO SHOOT", "mad": "M-7" },
+    { "category": "CAMPAIGN", "milestone": "BRIEF POSM RETAIL DEV", "mad": "M-8", "complexity": "COMPLEXITY 3" },
+    { "category": "CAMPAIGN", "milestone": "BRIEF POSM RETAIL DEV", "mad": "M-6", "complexity": "COMPLEXITY 1&2" },
+    { "category": "CAMPAIGN", "milestone": "WIP POSM SHARING", "mad": "M-6" },
+    { "category": "CAMPAIGN", "milestone": "POSM ORDER BOOK", "mad": "M-5.5", "complexity": "COMPLEXITY 3" },
+    { "category": "CAMPAIGN", "milestone": "POSM ORDER BOOK", "mad": "M-4.5", "complexity": "COMPLEXITY 1&2" },
+    { "category": "CAMPAIGN", "milestone": "GO 360 STRATEGIC NOTE", "mad": "M-5" },
+    { "category": "CAMPAIGN", "milestone": "PDP SHOOT", "mad": "M-5" },
+    { "category": "CAMPAIGN", "milestone": "GO KEY VISUALS", "mad": "M-4" },
+    { "category": "CAMPAIGN", "milestone": "ERETAIL COMPONENTS", "mad": "M-3" },
+    { "category": "CAMPAIGN", "milestone": "DMI ASSETS FINAL LIST", "mad": "M-2" },
+    { "category": "CAMPAIGN", "milestone": "CAMPAIGN BOOKS", "mad": "M-2" },
+    { "category": "CAMPAIGN", "milestone": "GO E-RETAIL PDP ASSETS", "mad": "M-2" },
+    { "category": "CAMPAIGN", "milestone": "GO PRIORITY PAID MEDIA ASSETS", "mad": "M-1" },
+    { "category": "CAMPAIGN", "milestone": "OTHER ASSETS", "mad": "MAD" },
+    { "category": "CAMPAIGN", "milestone": "MAD FACTORY/POSM", "mad": "MAD" },
+    { "category": "CAMPAIGN", "milestone": "OCD", "mad": "M+4" },
+    { "category": "CAMPAIGN", "milestone": "ASSETS PERFORMANCE REVIEW", "mad": "M+7" }
+  ]
+},
+{
+  "productLaunchType": "Product Launch China Normal Cosmetics",
+  "complexity": "3T/4T",
+  "campaignType": "New Territory",
+  "posm": "Yes:Locally Produced",
+  "milestones": [
+    { "category": "COLLECTOR / PRODUCT", "milestone": "GO BRIEF MAGELLAN", "mad": "M-22" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "GO PROJECT MAGELLAN", "mad": "M-20" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "OK PACK", "mad": "M-20" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "OK FORMULA", "mad": "M-17" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "GO LAUNCH MAGELLAN", "mad": "M-17" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "MARKETING BOOK", "mad": "M-14.5" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "DEFINITIVE ARTWORKS", "mad": "M-8" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "SAMPLES FOR TESTING CHINA", "mad": "M-5" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "GO OFF/CLAIMS", "mad": "M-6" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "MAD FSC CHINA", "mad": "M-2" },
+    { "category": "CAMPAIGN", "milestone": "STRATEGY & COMMUNICATION BRIEF", "mad": "M-16" },
+    { "category": "CAMPAIGN", "milestone": "ACTIVATION STRATEGY ALIGNMENT", "mad": "M-11" },
+    { "category": "CAMPAIGN", "milestone": "GO 360 KICK OFF", "mad": "M-12" },
+    { "category": "CAMPAIGN", "milestone": "PRE-SHOOTS CONSULTATION", "mad": "M-8" },
+    { "category": "CAMPAIGN", "milestone": "HERO SHOOT", "mad": "M-6" },
+    { "category": "CAMPAIGN", "milestone": "WIP POSM SHARING", "mad": "M-6" },
+    { "category": "CAMPAIGN", "milestone": "POSM ORDER BOOK", "mad": "M-3.5", "complexity": "COMPLEXITY 1&2" },
+    { "category": "CAMPAIGN", "milestone": "GO 360 STRATEGIC NOTE", "mad": "M-5" },
+    { "category": "CAMPAIGN", "milestone": "PDP SHOOT", "mad": "M-5" },
+    { "category": "CAMPAIGN", "milestone": "GO KEY VISUALS", "mad": "M-3" },
+    { "category": "CAMPAIGN", "milestone": "ERETAIL COMPONENTS", "mad": "M-3" },
+    { "category": "CAMPAIGN", "milestone": "DMI ASSETS FINAL LIST", "mad": "M-2" },
+    { "category": "CAMPAIGN", "milestone": "CAMPAIGN BOOKS", "mad": "M-2" },
+    { "category": "CAMPAIGN", "milestone": "GO E-RETAIL PDP ASSETS", "mad": "M-2" },
+    { "category": "CAMPAIGN", "milestone": "GO PRIORITY PAID MEDIA ASSETS", "mad": "M-1" },
+    { "category": "CAMPAIGN", "milestone": "OTHER ASSETS", "mad": "MAD" },
+    { "category": "CAMPAIGN", "milestone": "MAD FACTORY/POSM", "mad": "MAD" },
+    { "category": "CAMPAIGN", "milestone": "OCD", "mad": "M+4" },
+    { "category": "CAMPAIGN", "milestone": "ASSETS PERFORMANCE REVIEW", "mad": "M+7" }
+  ]
+},
+{
+  "productLaunchType": "Product Launch China Normal Cosmetics",
+  "complexity": "3T/4T",
+  "campaignType": "New Territory",
+  "posm": "No",
+  "milestones": [
+    { "category": "COLLECTOR / PRODUCT", "milestone": "GO BRIEF MAGELLAN", "mad": "M-22" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "GO PROJECT MAGELLAN", "mad": "M-20" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "OK PACK", "mad": "M-20" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "OK FORMULA", "mad": "M-17" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "GO LAUNCH MAGELLAN", "mad": "M-17" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "MARKETING BOOK", "mad": "M-14.5" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "DEFINITIVE ARTWORKS", "mad": "M-8" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "SAMPLES FOR TESTING CHINA", "mad": "M-5" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "GO OFF/CLAIMS", "mad": "M-6" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "MAD FSC CHINA", "mad": "M-2" },
+    { "category": "CAMPAIGN", "milestone": "STRATEGY & COMMUNICATION BRIEF", "mad": "M-13" },
+    { "category": "CAMPAIGN", "milestone": "ACTIVATION STRATEGY ALIGNMENT", "mad": "M-11" },
+    { "category": "CAMPAIGN", "milestone": "GO 360 KICK OFF", "mad": "M-6" },
+    { "category": "CAMPAIGN", "milestone": "PRE-SHOOTS CONSULTATION", "mad": "M-6" },
+    { "category": "CAMPAIGN", "milestone": "HERO SHOOT", "mad": "M-4" },
+    { "category": "CAMPAIGN", "milestone": "GO 360 STRATEGIC NOTE", "mad": "M-5" },
+    { "category": "CAMPAIGN", "milestone": "PDP SHOOT", "mad": "M-5" },
+    { "category": "CAMPAIGN", "milestone": "GO KEY VISUALS", "mad": "M-1" },
+    { "category": "CAMPAIGN", "milestone": "ERETAIL COMPONENTS", "mad": "M-3" },
+    { "category": "CAMPAIGN", "milestone": "DMI ASSETS FINAL LIST", "mad": "M-2" },
+    { "category": "CAMPAIGN", "milestone": "CAMPAIGN BOOKS", "mad": "M-2" },
+    { "category": "CAMPAIGN", "milestone": "GO E-RETAIL PDP ASSETS", "mad": "M-2" },
+    { "category": "CAMPAIGN", "milestone": "GO PRIORITY PAID MEDIA ASSETS", "mad": "M-1" },
+    { "category": "CAMPAIGN", "milestone": "OTHER ASSETS", "mad": "MAD" },
+    { "category": "CAMPAIGN", "milestone": "MAD FACTORY/POSM", "mad": "MAD" },
+    { "category": "CAMPAIGN", "milestone": "OCD", "mad": "M+4" },
+    { "category": "CAMPAIGN", "milestone": "ASSETS PERFORMANCE REVIEW", "mad": "M+7" }
+  ]
+},
+{
+  "productLaunchType": "Product Launch China Normal Cosmetics",
+  "complexity": "3T/4T",
+  "campaignType": "No Dedicated Campaign",
+  "posm": "None",
+  "milestones": [
+    { "category": "COLLECTOR / PRODUCT", "milestone": "GO BRIEF MAGELLAN", "mad": "M-22" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "GO PROJECT MAGELLAN", "mad": "M-20" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "OK PACK", "mad": "M-20" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "OK FORMULA", "mad": "M-17" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "GO LAUNCH MAGELLAN", "mad": "M-17" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "MARKETING BOOK", "mad": "M-14.5" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "DEFINITIVE ARTWORKS", "mad": "M-8" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "SAMPLES FOR TESTING CHINA", "mad": "M-5" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "GO OFF/CLAIMS", "mad": "M-6" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "MAD FSC CHINA", "mad": "M-2" },
+    { "category": "CAMPAIGN", "milestone": "PDP SHOOT", "mad": "M-5" },
+    { "category": "CAMPAIGN", "milestone": "ERETAIL COMPONENTS", "mad": "M-3" },
+    { "category": "CAMPAIGN", "milestone": "GO E-RETAIL PDP ASSETS", "mad": "M-2" },
+    { "category": "CAMPAIGN", "milestone": "MAD FACTORY/POSM", "mad": "MAD" },
+    { "category": "CAMPAIGN", "milestone": "OCD", "mad": "M+4" },
+    { "category": "CAMPAIGN", "milestone": "ASSETS PERFORMANCE REVIEW", "mad": "M+7" }
+  ]
+},
+{
+  "productLaunchType": "Product Launch China Special Cosmetics",
+  "complexity": "1T/2T",
+  "campaignType": "Standard",
+  "posm": "Yes:DMI Produced",
+  "milestones": [
+    { "category": "COLLECTOR / PRODUCT", "milestone": "GO BRIEF MAGELLAN", "mad": "M-24" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "GO PROJECT MAGELLAN", "mad": "M-23" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "OK PACK", "mad": "M-23" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "OK FORMULA", "mad": "M-22" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "GO LAUNCH MAGELLAN", "mad": "M-21.5" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "MARKETING BOOK", "mad": "M-21.5" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "DEFINITIVE ARTWORKS", "mad": "M-21" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "SAMPLES FOR TESTING CHINA", "mad": "M-21" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "GO OFF/CLAIMS", "mad": "M-16" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "MAD FSC CHINA", "mad": "M-11" },
+    { "category": "CAMPAIGN", "milestone": "STRATEGY & COMMUNICATION BRIEF", "mad": "M-12" },
+    { "category": "CAMPAIGN", "milestone": "ACTIVATION STRATEGY ALIGNMENT", "mad": "M-11" },
+    { "category": "CAMPAIGN", "milestone": "GO 360 KICK OFF", "mad": "M-9" },
+    { "category": "CAMPAIGN", "milestone": "PRE-SHOOTS CONSULTATION", "mad": "M-9" },
+    { "category": "CAMPAIGN", "milestone": "HERO SHOOT", "mad": "M-7" },
+    { "category": "CAMPAIGN", "milestone": "BRIEF POSM RETAIL DEV", "mad": "M-8", "complexity": "COMPLEXITY 3" },
+    { "category": "CAMPAIGN", "milestone": "BRIEF POSM RETAIL DEV", "mad": "M-6", "complexity": "COMPLEXITY 1&2" },
+    { "category": "CAMPAIGN", "milestone": "WIP POSM SHARING", "mad": "M-6" },
+    { "category": "CAMPAIGN", "milestone": "POSM ORDER BOOK", "mad": "M-5.5", "complexity": "COMPLEXITY 3" },
+    { "category": "CAMPAIGN", "milestone": "POSM ORDER BOOK", "mad": "M-4.5", "complexity": "COMPLEXITY 1&2" },
+    { "category": "CAMPAIGN", "milestone": "GO 360 STRATEGIC NOTE", "mad": "M-5" },
+    { "category": "CAMPAIGN", "milestone": "PDP SHOOT", "mad": "M-5" },
+    { "category": "CAMPAIGN", "milestone": "GO KEY VISUALS", "mad": "M-4" },
+    { "category": "CAMPAIGN", "milestone": "ERETAIL COMPONENTS", "mad": "M-3" },
+    { "category": "CAMPAIGN", "milestone": "DMI ASSETS FINAL LIST", "mad": "M-2" },
+    { "category": "CAMPAIGN", "milestone": "CAMPAIGN BOOKS", "mad": "M-2" },
+    { "category": "CAMPAIGN", "milestone": "GO E-RETAIL PDP ASSETS", "mad": "M-2" },
+    { "category": "CAMPAIGN", "milestone": "GO PRIORITY PAID MEDIA ASSETS", "mad": "M-1" },
+    { "category": "CAMPAIGN", "milestone": "OTHER ASSETS", "mad": "MAD" },
+    { "category": "CAMPAIGN", "milestone": "MAD FACTORY/POSM", "mad": "MAD" },
+    { "category": "CAMPAIGN", "milestone": "OCD", "mad": "M+4" },
+    { "category": "CAMPAIGN", "milestone": "ASSETS PERFORMANCE REVIEW", "mad": "M+7" }
+  ]
+},
+{
+  "productLaunchType": "Product Launch China Special Cosmetics",
+  "complexity": "1T/2T",
+  "campaignType": "Standard",
+  "posm": "Yes:Locally Produced",
+  "milestones": [
+    { "category": "COLLECTOR / PRODUCT", "milestone": "GO BRIEF MAGELLAN", "mad": "M-24" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "GO PROJECT MAGELLAN", "mad": "M-23" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "OK PACK", "mad": "M-23" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "OK FORMULA", "mad": "M-22" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "GO LAUNCH MAGELLAN", "mad": "M-21.5" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "MARKETING BOOK", "mad": "M-21.5" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "DEFINITIVE ARTWORKS", "mad": "M-21" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "SAMPLES FOR TESTING CHINA", "mad": "M-21" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "GO OFF/CLAIMS", "mad": "M-16" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "MAD FSC CHINA", "mad": "M-11" },
+    { "category": "CAMPAIGN", "milestone": "STRATEGY & COMMUNICATION BRIEF", "mad": "M-12" },
+    { "category": "CAMPAIGN", "milestone": "ACTIVATION STRATEGY ALIGNMENT", "mad": "M-11" },
+    { "category": "CAMPAIGN", "milestone": "GO 360 KICK OFF", "mad": "M-9" },
+    { "category": "CAMPAIGN", "milestone": "PRE-SHOOTS CONSULTATION", "mad": "M-8" },
+    { "category": "CAMPAIGN", "milestone": "HERO SHOOT", "mad": "M-6" },
+    { "category": "CAMPAIGN", "milestone": "WIP POSM SHARING", "mad": "M-6" },
+    { "category": "CAMPAIGN", "milestone": "POSM ORDER BOOK", "mad": "M-3.5", "complexity": "COMPLEXITY 1&2" },
+    { "category": "CAMPAIGN", "milestone": "GO 360 STRATEGIC NOTE", "mad": "M-5" },
+    { "category": "CAMPAIGN", "milestone": "PDP SHOOT", "mad": "M-5" },
+    { "category": "CAMPAIGN", "milestone": "GO KEY VISUALS", "mad": "M-3" },
+    { "category": "CAMPAIGN", "milestone": "ERETAIL COMPONENTS", "mad": "M-3" },
+    { "category": "CAMPAIGN", "milestone": "DMI ASSETS FINAL LIST", "mad": "M-2" },
+    { "category": "CAMPAIGN", "milestone": "CAMPAIGN BOOKS", "mad": "M-2" },
+    { "category": "CAMPAIGN", "milestone": "GO E-RETAIL PDP ASSETS", "mad": "M-2" },
+    { "category": "CAMPAIGN", "milestone": "GO PRIORITY PAID MEDIA ASSETS", "mad": "M-1" },
+    { "category": "CAMPAIGN", "milestone": "OTHER ASSETS", "mad": "MAD" },
+    { "category": "CAMPAIGN", "milestone": "MAD FACTORY/POSM", "mad": "MAD" },
+    { "category": "CAMPAIGN", "milestone": "OCD", "mad": "M+4" },
+    { "category": "CAMPAIGN", "milestone": "ASSETS PERFORMANCE REVIEW", "mad": "M+7" }
+  ]
+},
+{
+  "productLaunchType": "Product Launch China Special Cosmetics",
+  "complexity": "1T/2T",
+  "campaignType": "Standard",
+  "posm": "No",
+  "expectedCentralLaunchDate": "2025-07-31",
+  "milestones": [
+    { "category": "COLLECTOR / PRODUCT", "milestone": "GO BRIEF MAGELLAN", "mad": "M-24" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "GO PROJECT MAGELLAN", "mad": "M-23" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "OK PACK", "mad": "M-23" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "OK FORMULA", "mad": "M-22" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "GO LAUNCH MAGELLAN", "mad": "M-21.5" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "MARKETING BOOK", "mad": "M-21.5" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "DEFINITIVE ARTWORKS", "mad": "M-21" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "SAMPLES FOR TESTING CHINA", "mad": "M-21" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "GO OFF/CLAIMS", "mad": "M-16" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "MAD FSC CHINA", "mad": "M-11" },
+    { "category": "CAMPAIGN", "milestone": "STRATEGY & COMMUNICATION BRIEF", "mad": "M-9" },
+    { "category": "CAMPAIGN", "milestone": "ACTIVATION STRATEGY ALIGNMENT", "mad": "M-11" },
+    { "category": "CAMPAIGN", "milestone": "GO 360 KICK OFF", "mad": "M-6" },
+    { "category": "CAMPAIGN", "milestone": "PRE-SHOOTS CONSULTATION", "mad": "M-6" },
+    { "category": "CAMPAIGN", "milestone": "HERO SHOOT", "mad": "M-4" },
+    { "category": "CAMPAIGN", "milestone": "GO 360 STRATEGIC NOTE", "mad": "M-5" },
+    { "category": "CAMPAIGN", "milestone": "PDP SHOOT", "mad": "M-5" },
+    { "category": "CAMPAIGN", "milestone": "GO KEY VISUALS", "mad": "M-1" },
+    { "category": "CAMPAIGN", "milestone": "ERETAIL COMPONENTS", "mad": "M-3" },
+    { "category": "CAMPAIGN", "milestone": "DMI ASSETS FINAL LIST", "mad": "M-2" },
+    { "category": "CAMPAIGN", "milestone": "CAMPAIGN BOOKS", "mad": "M-2" },
+    { "category": "CAMPAIGN", "milestone": "GO E-RETAIL PDP ASSETS", "mad": "M-2" },
+    { "category": "CAMPAIGN", "milestone": "GO PRIORITY PAID MEDIA ASSETS", "mad": "M-1" },
+    { "category": "CAMPAIGN", "milestone": "OTHER ASSETS", "mad": "MAD" },
+    { "category": "CAMPAIGN", "milestone": "MAD FACTORY/POSM", "mad": "MAD" },
+    { "category": "CAMPAIGN", "milestone": "OCD", "mad": "M+4" },
+    { "category": "CAMPAIGN", "milestone": "ASSETS PERFORMANCE REVIEW", "mad": "M+7" }
+  ]
+},
+{
+  "productLaunchType": "Product Launch China Special Cosmetics",
+  "complexity": "1T/2T",
+  "campaignType": "New Territory",
+  "posm": "Yes:DMI Produced",
+  "milestones": [
+    { "category": "COLLECTOR / PRODUCT", "milestone": "GO BRIEF MAGELLAN", "mad": "M-24" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "GO PROJECT MAGELLAN", "mad": "M-23" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "OK PACK", "mad": "M-23" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "OK FORMULA", "mad": "M-22" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "GO LAUNCH MAGELLAN", "mad": "M-21.5" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "MARKETING BOOK", "mad": "M-21.5" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "DEFINITIVE ARTWORKS", "mad": "M-21" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "SAMPLES FOR TESTING CHINA", "mad": "M-21" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "GO OFF/CLAIMS", "mad": "M-16" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "MAD FSC CHINA", "mad": "M-11" },
+    { "category": "CAMPAIGN", "milestone": "STRATEGY & COMMUNICATION BRIEF", "mad": "M-16" },
+    { "category": "CAMPAIGN", "milestone": "ACTIVATION STRATEGY ALIGNMENT", "mad": "M-11" },
+    { "category": "CAMPAIGN", "milestone": "GO 360 KICK OFF", "mad": "M-12" },
+    { "category": "CAMPAIGN", "milestone": "PRE-SHOOTS CONSULTATION", "mad": "M-9" },
+    { "category": "CAMPAIGN", "milestone": "HERO SHOOT", "mad": "M-7" },
+    { "category": "CAMPAIGN", "milestone": "BRIEF POSM RETAIL DEV", "mad": "M-8", "complexity": "COMPLEXITY 3" },
+    { "category": "CAMPAIGN", "milestone": "BRIEF POSM RETAIL DEV", "mad": "M-6", "complexity": "COMPLEXITY 1&2" },
+    { "category": "CAMPAIGN", "milestone": "WIP POSM SHARING", "mad": "M-6" },
+    { "category": "CAMPAIGN", "milestone": "POSM ORDER BOOK", "mad": "M-5.5", "complexity": "COMPLEXITY 3" },
+    { "category": "CAMPAIGN", "milestone": "POSM ORDER BOOK", "mad": "M-4.5", "complexity": "COMPLEXITY 1&2" },
+    { "category": "CAMPAIGN", "milestone": "GO 360 STRATEGIC NOTE", "mad": "M-5" },
+    { "category": "CAMPAIGN", "milestone": "PDP SHOOT", "mad": "M-5" },
+    { "category": "CAMPAIGN", "milestone": "GO KEY VISUALS", "mad": "M-4" },
+    { "category": "CAMPAIGN", "milestone": "ERETAIL COMPONENTS", "mad": "M-3" },
+    { "category": "CAMPAIGN", "milestone": "DMI ASSETS FINAL LIST", "mad": "M-2" },
+    { "category": "CAMPAIGN", "milestone": "CAMPAIGN BOOKS", "mad": "M-2" },
+    { "category": "CAMPAIGN", "milestone": "GO E-RETAIL PDP ASSETS", "mad": "M-2" },
+    { "category": "CAMPAIGN", "milestone": "GO PRIORITY PAID MEDIA ASSETS", "mad": "M-1" },
+    { "category": "CAMPAIGN", "milestone": "MAD FACTORY/POSM", "mad": "MAD" },
+    { "category": "CAMPAIGN", "milestone": "OCD", "mad": "M+4" },
+    { "category": "CAMPAIGN", "milestone": "ASSETS PERFORMANCE REVIEW", "mad": "M+7" }
+  ]
+},
+{
+  "productLaunchType": "Product Launch China Special Cosmetics",
+  "complexity": "1T/2T",
+  "campaignType": "New Territory",
+  "posm": "Yes:Locally Produced",
+  "milestones": [
+    { "category": "COLLECTOR / PRODUCT", "milestone": "GO BRIEF MAGELLAN", "mad": "M-24" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "GO PROJECT MAGELLAN", "mad": "M-23" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "OK PACK", "mad": "M-23" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "OK FORMULA", "mad": "M-22" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "GO LAUNCH MAGELLAN", "mad": "M-21.5" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "MARKETING BOOK", "mad": "M-21.5" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "DEFINITIVE ARTWORKS", "mad": "M-21" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "SAMPLES FOR TESTING CHINA", "mad": "M-21" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "GO OFF/CLAIMS", "mad": "M-16" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "MAD FSC CHINA", "mad": "M-11" },
+    { "category": "CAMPAIGN", "milestone": "STRATEGY & COMMUNICATION BRIEF", "mad": "M-16" },
+    { "category": "CAMPAIGN", "milestone": "ACTIVATION STRATEGY ALIGNMENT", "mad": "M-11" },
+    { "category": "CAMPAIGN", "milestone": "GO 360 KICK OFF", "mad": "M-12" },
+    { "category": "CAMPAIGN", "milestone": "PRE-SHOOTS CONSULTATION", "mad": "M-8" },
+    { "category": "CAMPAIGN", "milestone": "HERO SHOOT", "mad": "M-6" },
+    { "category": "CAMPAIGN", "milestone": "WIP POSM SHARING", "mad": "M-6" },
+    {
+      "category": "CAMPAIGN",
+      "milestone": "POSM ORDER BOOK",
+      "mad": "M-3.5",
+      "complexity": "COMPLEXITY 1&2"
+    },
+    { "category": "CAMPAIGN", "milestone": "GO 360 STRATEGIC NOTE", "mad": "M-5" },
+    { "category": "CAMPAIGN", "milestone": "PDP SHOOT", "mad": "M-5" },
+    { "category": "CAMPAIGN", "milestone": "GO KEY VISUALS", "mad": "M-3" },
+    { "category": "CAMPAIGN", "milestone": "ERETAIL COMPONENTS", "mad": "M-3" },
+    { "category": "CAMPAIGN", "milestone": "DMI ASSETS FINAL LIST", "mad": "M-2" },
+    { "category": "CAMPAIGN", "milestone": "CAMPAIGN BOOKS", "mad": "M-2" },
+    { "category": "CAMPAIGN", "milestone": "GO E-RETAIL PDP ASSETS", "mad": "M-2" },
+    { "category": "CAMPAIGN", "milestone": "GO PRIORITY PAID MEDIA ASSETS", "mad": "M-1" },
+    { "category": "CAMPAIGN", "milestone": "MAD FACTORY/POSM", "mad": "MAD" },
+    { "category": "CAMPAIGN", "milestone": "OCD", "mad": "M+4" },
+    { "category": "CAMPAIGN", "milestone": "ASSETS PERFORMANCE REVIEW", "mad": "M+7" }
+  ]
+},
+{
+  "productLaunchType": "Product Launch China Special Cosmetics",
+  "complexity": "1T/2T",
+  "campaignType": "New Territory",
+  "posm": "No",
+  "milestones": [
+    { "category": "COLLECTOR / PRODUCT", "milestone": "GO BRIEF MAGELLAN", "mad": "M-24" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "GO PROJECT MAGELLAN", "mad": "M-23" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "OK PACK", "mad": "M-23" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "OK FORMULA", "mad": "M-22" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "GO LAUNCH MAGELLAN", "mad": "M-21.5" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "MARKETING BOOK", "mad": "M-21.5" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "DEFINITIVE ARTWORKS", "mad": "M-21" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "SAMPLES FOR TESTING CHINA", "mad": "M-21" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "GO OFF/CLAIMS", "mad": "M-16" },
+    { "category": "COLLECTOR / PRODUCT", "milestone": "MAD FSC CHINA", "mad": "M-11" },
+    { "category": "CAMPAIGN", "milestone": "STRATEGY & COMMUNICATION BRIEF", "mad": "M-16" },
+    { "category": "CAMPAIGN", "milestone": "ACTIVATION STRATEGY ALIGNMENT", "mad": "M-11" },
+    { "category": "CAMPAIGN", "milestone": "GO 360 KICK OFF", "mad": "M-12" },
+    { "category": "CAMPAIGN", "milestone": "PRE-SHOOTS CONSULTATION", "mad": "M-8" },
+    { "category": "CAMPAIGN", "milestone": "HERO SHOOT", "mad": "M-6" },
+    { "category": "CAMPAIGN", "milestone": "WIP POSM SHARING", "mad": "M-6" },
+    { "category": "CAMPAIGN", "milestone": "POSM ORDER BOOK", "mad": "M-3.5", "complexity": "COMPLEXITY 1&2" },
+    { "category": "CAMPAIGN", "milestone": "GO 360 STRATEGIC NOTE", "mad": "M-5" },
+    { "category": "CAMPAIGN", "milestone": "PDP SHOOT", "mad": "M-5" },
+    { "category": "CAMPAIGN", "milestone": "GO KEY VISUALS", "mad": "M-3" },
+    { "category": "CAMPAIGN", "milestone": "ERETAIL COMPONENTS", "mad": "M-3" },
+    { "category": "CAMPAIGN", "milestone": "DMI ASSETS FINAL LIST", "mad": "M-2" },
+    { "category": "CAMPAIGN", "milestone": "CAMPAIGN BOOKS", "mad": "M-2" },
+    { "category": "CAMPAIGN", "milestone": "GO E-RETAIL PDP ASSETS", "mad": "M-2" },
+    { "category": "CAMPAIGN", "milestone": "GO PRIORITY PAID MEDIA ASSETS", "mad": "M-1" },
+    { "category": "CAMPAIGN", "milestone": "MAD FACTORY/POSM", "mad": "MAD" },
+    { "category": "CAMPAIGN", "milestone": "OCD", "mad": "M+4" },
+    { "category": "CAMPAIGN", "milestone": "ASSETS PERFORMANCE REVIEW", "mad": "M+7" }
+  ]
+}
+
+
+
+
+
+
+
+
+
+
+]
